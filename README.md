@@ -8,7 +8,7 @@ Python and MongoDB CLI for loading and querying an IKEA furniture catalog of up 
 - MongoDB (running locally)
 - `pymongo`
 
-> **Important:** Run the program using `python3`, **not** `python`. On lab machines, `python` may point to Python 2 and the code will fail.
+> **Important:** Run the program using `python3`, **not** `python`. On some systems `python` may point to Python 2 and the code will fail.
 
 Install the Python dependency:
 
@@ -25,8 +25,6 @@ Start a MongoDB server on any open port. For example, on port `27017`:
 ```bash
 mongod --port 27017 --dbpath /path/to/your/data
 ```
-
-On lab machines, follow whatever instructions you've been given for starting `mongod` on your assigned port.
 
 ### 2. Load the data
 
